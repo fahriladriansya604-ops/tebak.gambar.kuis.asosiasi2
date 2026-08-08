@@ -1,0 +1,1 @@
+# tebak.gambar.kuis.asosiasi2
